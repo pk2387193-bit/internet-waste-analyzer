@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internet Waste Analyzer</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  text-align: center;
+  padding: 20px;
+}
+.container {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 450px;
+  margin: auto;
+}
+textarea {
+  width: 95%;
+  height: 100px;
+  padding: 10px;
+  margin: 15px 0;
+}
+button {
+  background: #0878e8;
+  color: white;
+  border: 0;
+  padding: 13px 25px;
+  border-radius: 8px;
+}
+#result {
+  margin-top: 20px;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Internet Waste Analyzer</h1>
+<p>अपना इंटरनेट उपयोग यहाँ लिखें।</p>
+<textarea id="usage" placeholder="आप इंटरनेट पर क्या करते हैं?"></textarea>
+<br>
+<button onclick="analyze()">Analyze</button>
+<div id="result"></div>
+</div>
+<script>
+function analyze() {
+  let usage = document.getElementById("usage").value.trim();
+  let result = document.getElementById("result");
+  if (!usage) {
+    result.innerText = "कृपया पहले अपना इंटरनेट उपयोग लिखें।";
+  } else {
+    result.innerText = "आपका विवरण मिल गया! इंटरनेट उपयोग की समीक्षा करें और अनावश्यक समय कम करने के तरीके खोजें।";
+  }
+}
+</script>
+</body>
+</html>
